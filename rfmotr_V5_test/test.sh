@@ -1,0 +1,1 @@
+python -m torch.distributed.run --nproc_per_node=1 test.py --use-distributed --config-path ./configs/train_dancetrack.yaml --outputs-dir ./outputs/memotr_dancetrack/ --batch-size 1 --data-root '/data/pos+mot/Datadir/'
